@@ -1,0 +1,21 @@
+# Gradle
+.gradle/
+build/
+
+# Локальные настройки (не загружаем на GitHub)
+local.properties
+
+# IDE
+.idea/
+*.iml
+
+# Системные файлы
+.DS_Store
+Thumbs.db
+
+# Собранные артефакты
+*.apk
+*.aab
+captures/
+.externalNativeBuild/
+.cxx/

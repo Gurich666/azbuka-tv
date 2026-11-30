@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Оригинальная иконка: оранжевый фон + буква "А" (не защищённый образ) -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="192dp"
+    android:height="192dp"
+    android:viewportWidth="192"
+    android:viewportHeight="192">
+
+    <!-- фон -->
+    <path
+        android:pathData="M0,0h192v192h-192z"
+        android:fillColor="#FFA726" />
+
+    <!-- буква А (треугольник) -->
+    <path
+        android:pathData="M96,20 L20,172 L172,172 Z"
+        android:fillColor="#FFFFFF" />
+
+    <!-- перекладина буквы А -->
+    <path
+        android:pathData="M54,108 L138,108 L138,130 L54,130 Z"
+        android:fillColor="#FFA726" />
+</vector>

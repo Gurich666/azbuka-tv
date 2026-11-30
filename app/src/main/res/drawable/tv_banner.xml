@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Баннер для TV-лаунчера: солнце и милая такса (прогресс залит наполовину) -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="320dp"
+    android:height="180dp"
+    android:viewportWidth="320"
+    android:viewportHeight="180">
+
+    <!-- фон -->
+    <path
+        android:pathData="M0,0h320v180h-320z"
+        android:fillColor="#90CAF9" />
+
+    <!-- солнце -->
+    <path
+        android:pathData="M283,26 a13,13 0 1,0 26,0 a13,13 0 1,0 -26,0 Z"
+        android:fillColor="#FFD54F" />
+
+    <!-- голова таксы -->
+    <path
+        android:pathData="M24,138 a20,20 0 1,0 40,0 a20,20 0 1,0 -40,0 Z"
+        android:fillColor="#8D6E63" />
+
+    <!-- ухо -->
+    <path
+        android:pathData="M30,124 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0 Z"
+        android:fillColor="#6D4C41" />
+
+    <!-- нос -->
+    <path
+        android:pathData="M22,138 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0 Z"
+        android:fillColor="#3E2723" />
+
+    <!-- тело таксы -->
+    <path
+        android:pathData="M60,120h200v32h-200z"
+        android:fillColor="#8D6E63" />
+
+    <!-- заполнение тела (прогресс) -->
+    <path
+        android:pathData="M60,120h120v32h-120z"
+        android:fillColor="#BC8F8F" />
+
+    <!-- хвост -->
+    <path
+        android:pathData="M256,98h16v20h-16z"
+        android:fillColor="#8D6E63" />
+
+    <!-- лапки -->
+    <path android:pathData="M80,150h12v16h-12z" android:fillColor="#8D6E63" />
+    <path android:pathData="M120,150h12v16h-12z" android:fillColor="#8D6E63" />
+    <path android:pathData="M200,150h12v16h-12z" android:fillColor="#8D6E63" />
+    <path android:pathData="M240,150h12v16h-12z" android:fillColor="#8D6E63" />
+</vector>
