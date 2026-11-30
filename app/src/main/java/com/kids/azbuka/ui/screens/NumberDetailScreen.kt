@@ -63,7 +63,7 @@ fun NumberDetailScreen(navController: NavHostController, value: Int) {
         horizontalAlignment = Alignment.CenterHorizontally,
         verticalArrangement = Arrangement.SpaceEvenly
     ) {
-        BackButton({ navController.popBackStack() }, Modifier.align(Alignment.Start))
+        BackButton(Modifier.align(Alignment.Start)) { navController.popBackStack() }
 
         Text(item.word, fontSize = 56.sp, fontWeight = FontWeight.Bold, color = config.onSurface)
         Text(

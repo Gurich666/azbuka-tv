@@ -49,7 +49,7 @@ fun ParentGateScreen(navController: NavHostController) {
             horizontalAlignment = Alignment.CenterHorizontally,
             verticalArrangement = Arrangement.SpaceEvenly
         ) {
-            BackButton({ navController.popBackStack() }, Modifier.align(Alignment.Start).padding(start = 24.dp))
+            BackButton(Modifier.align(Alignment.Start).padding(start = 24.dp)) { navController.popBackStack() }
 
             Column(horizontalAlignment = Alignment.CenterHorizontally) {
                 Text("🔒", fontSize = 90.sp)

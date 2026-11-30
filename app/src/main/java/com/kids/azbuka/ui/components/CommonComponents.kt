@@ -91,7 +91,7 @@ fun BigButton(
  * Кнопка "Назад" в левом верхнем углу экрана.
  */
 @Composable
-fun BackButton(onClick: () -> Unit, modifier: Modifier = Modifier) {
+fun BackButton(modifier: Modifier = Modifier, onClick: () -> Unit) {
     val config = LocalThemeConfig.current
     FocusableCard(
         onClick = onClick,

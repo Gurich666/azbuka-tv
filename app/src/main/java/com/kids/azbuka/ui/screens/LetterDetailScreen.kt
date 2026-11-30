@@ -64,7 +64,7 @@ fun LetterDetailScreen(navController: NavHostController, index: Int) {
         horizontalAlignment = Alignment.CenterHorizontally,
         verticalArrangement = Arrangement.SpaceEvenly
     ) {
-        BackButton({ navController.popBackStack() }, Modifier.align(Alignment.Start))
+        BackButton(Modifier.align(Alignment.Start)) { navController.popBackStack() }
 
         Text(text = letter.emoji, fontSize = 110.sp)
         Text(

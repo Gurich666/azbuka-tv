@@ -76,18 +76,6 @@ fun BuildWordGameScreen(navController: NavHostController) {
         speak(Phrases.BUILD_WORD)
     }
 
-    fun choose(i: Int) {
-        if (used[i] || chosen.size >= puzzle.letters.size) return
-        val nextChosen = chosen + i
-        chosen = nextChosen
-        used = used.toMutableList().also { it[i] = true }
-        if (settings.soundEnabled) container.soundEffects.soft()
-        speak(pool[i])
-        if (nextChosen.size == puzzle.letters.size) {
-            checkWord(nextChosen)
-        }
-    }
-
     fun checkWord(selected: List<Int>) {
         val built = selected.joinToString("") { pool[it] }
         if (built == puzzle.word.uppercase()) {
@@ -103,6 +91,18 @@ fun BuildWordGameScreen(navController: NavHostController) {
             speak(Phrases.TRY_AGAIN)
             chosen = emptyList()
             used = List(pool.size) { false }
+        }
+    }
+
+    fun choose(i: Int) {
+        if (used[i] || chosen.size >= puzzle.letters.size) return
+        val nextChosen = chosen + i
+        chosen = nextChosen
+        used = used.toMutableList().also { it[i] = true }
+        if (settings.soundEnabled) container.soundEffects.soft()
+        speak(pool[i])
+        if (nextChosen.size == puzzle.letters.size) {
+            checkWord(nextChosen)
         }
     }
 
